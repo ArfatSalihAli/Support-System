@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Etqan Support System{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/auth.css' %}">
+</head>
+<body>
+
+    <!-- ✅ Navbar المشترك -->
+    <div class="navbar">
+        <div class="logo">Etqan</div>
+        <div class="right-links">
+            <a href="{% url 'login' %}" class="nav-link">Login</a>
+            <a href="{% url 'register' %}" class="nav-link">Register</a>
+        </div>
+    </div>
+
+    <div class="auth-container">
+        {% block content %}
+        {% endblock %}
+    </div>
+
+</body>
+</html>

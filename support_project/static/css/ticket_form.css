@@ -1,0 +1,79 @@
+.ticket-form {
+  background: #2f2f2f; /* خلفية داكنة رمادية */
+  padding: 50px 70px;
+  border-radius: 15px;
+  max-width: 600px;
+  margin: 30px auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  color: #eee;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: ltr; /* هذا لتحديد اتجاه الصفحة */  text-align: left; /* المحاذاة لليسار */
+  text-align: left;
+}
+
+.ticket-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #bbb;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.ticket-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #ccc;
+  font-size: 15px;
+}
+
+.ticket-form input[type="text"],
+.ticket-form input[type="email"],
+.ticket-form select,
+.ticket-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 22px;
+  border-radius: 10px;
+  border: none;
+  background: #444;
+  color: #eee;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: background-color 0.3s, box-shadow 0.3s;
+  resize: vertical;
+}
+
+.ticket-form input[type="text"]:focus,
+.ticket-form input[type="email"]:focus,
+.ticket-form select:focus,
+.ticket-form textarea:focus {
+  outline: none;
+  background: #555;
+  box-shadow: 0 0 8px #88c0d0;
+  color: #fff;
+}
+
+.ticket-form textarea {
+  min-height: 120px;
+  font-family: inherit;
+}
+
+.ticket-form button {
+  width: 100%;
+  padding: 15px 0;
+  background: #607d8b; /* لون أزرق رمادي جذاب */
+  border: none;
+  border-radius: 15px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease;
+}
+
+.ticket-form button:hover {
+  background: #455a64;
+  box-shadow: 0 5px 15px rgba(69, 90, 100, 0.7);
+}

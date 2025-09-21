@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3f3f3;
+    direction: ltr; /* الاتجاه من اليسار لليمين */
+}
+
+/* ✅ شريط التنقل العلوي */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background-color: #2f2f2f;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    z-index: 1000;
+}
+
+/* ✅ الشعار */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ccc;
+}
+
+/* ✅ الترحيب */
+.welcome {
+    font-size: 16px;
+}
+
+/* ✅ الحاوية الرئيسية */
+.container {
+    display: flex;
+    flex-direction: row; /* sidebar يسار - المحتوى يمين */
+    min-height: 100vh;
+}
+
+/* ✅ الشريط الجانبي */
+.sidebar {
+    position: fixed;
+    top: 60px;
+    left: 0; /* تم نقله إلى اليسار */
+    width: 220px;
+    height: calc(100vh - 60px);
+    background-color: #3a3a3a;
+    padding-top: 20px;
+    overflow-y: auto;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 8px 12px;
+    display: block;
+    border-radius: 8px;
+    background-color: #f0f0f0;
+    transition: background-color 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background-color: #c2c2c2;
+}
+
+/* ✅ المحتوى الرئيسي */
+.main-content {
+    margin-left: 240px; /* نترك مساحة للـ sidebar */
+    margin-top: 80px;   /* نترك مساحة للـ navbar */
+    padding: 30px;
+    background-color: #fff;
+    flex-grow: 1;
+}

@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en"dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Etqan - نظام الدعم الفني{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">
+            <span>Etqan</span>
+        </div>
+        <div class="welcome">
+            Hello، {{ request.user.username }}
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="sidebar">
+            <ul>
+                <li><a href="{% url 'dashboard' %}">🏠 dashboard</a></li>
+                <li><a href="{% url 'create_ticket' %}">🎫 Create a Ticket</a></li>
+                <li><a href="{% url 'logout' %}">🚪LogOut </a></li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            {% block content %}
+            <!-- المحتوى الديناميكي -->
+            {% endblock %}
+        </div>
+    </div>
+
+</body>
+</html>

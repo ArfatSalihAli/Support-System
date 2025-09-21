@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+{% endblock %}
+
+{% block content %}
+<h2>📊 Dashboard</h2>
+
+<div class="dashboard-cards">
+  <div class="card-box">
+    <h3>Total Tickets</h3>
+    <p>{{ tickets_created }}</p>
+  </div>
+  <div class="card-box" style="background:#e3f2fd;">
+    <h3>In Progress</h3>
+    <p>{{ tickets_in_progress }}</p>
+  </div>
+  <div class="card-box" style="background:#c8e6c9;">
+    <h3>Resolved</h3>
+    <p>{{ tickets_resolved }}</p>
+  </div>
+  <div class="card-box" style="background:#ffcdd2;">
+    <h3>Closed</h3>
+    <p>{{ tickets_closed }}</p>
+  </div>
+</div>
+
+<h3>📈 Ticket Status Chart</h3>
+<div class="chart-container" style="height: 400px;">
+  <canvas id="ticketChart"></canvas>
+</div>
+
+<h3>🕒 Last 5 Tickets:</h3>
+<ul class="recent-tickets">
+  {% for ticket in recent_tickets %}
+    <li>{{ ticket.title }} - Status: {{ ticket.get_status_display }}</li>
+  {% empty %}
+    <li>No tickets created yet.</li>
+  {% endfor %}
+</ul>
+
+<script>
+  const ctx = document.getElementById('ticketChart').getContext('2d');
+  const ticketsChart = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ['Created', 'In Progress', 'Resolved', 'Closed'],
+      datasets: [{
+        label: 'Tickets',
+        data: [{{ tickets_created }}, {{ tickets_in_progress }}, {{ tickets_resolved }}, {{ tickets_closed }}],
+        backgroundColor: [
+          '#42a5f5', // Created
+          '#66bb6a', // In Progress
+          '#ffa726', // Resolved
+          '#ef5350'  // Closed
+        ],
+        borderRadius: 6
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: {
+          beginAtZero: true,
+          ticks: {
+            stepSize: 1
+          }
+        }
+      }
+    }
+  });
+</script>
+
+{% endblock %}

@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ticket Created - Etqan</title>
+    <link rel="stylesheet" href="{% static 'css/success.css' %}">
+</head>
+<body>
+
+<div class="success-container">
+    <div class="icon-box">
+        <span class="checkmark">✔</span>
+    </div>
+    <h2 class="title">Ticket Submitted Successfully!</h2>
+    <p class="message">Your support request has been received and is being processed.</p>
+
+    <a href="{% url 'create_ticket' %}" class="btn">🎫 Create Another Ticket</a>
+    <a href="{% url 'dashboard' %}" class="btn secondary">🏠 Back to Dashboard</a>
+</div>
+
+<div class="toast" id="toast">✅ Ticket created successfully!</div>
+
+<script>
+    window.addEventListener('DOMContentLoaded', () => {
+        const toast = document.getElementById('toast');
+        toast.style.opacity = '1';
+        setTimeout(() => {
+            toast.style.opacity = '0';
+        }, 3000);
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Etqan Auth{% endblock %}</title>
+
+    {# 🧩 استيراد CSS من كل صفحة يرث هذا الملف #}
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+    <!-- ✅ Navbar ثابت مشترك -->
+    <div class="auth-navbar">
+        <div class="logo">Etqan</div>
+    </div>
+
+    <!-- ✅ محتوى كل صفحة Login / Register -->
+    <div class="auth-container">
+        {% block content %}{% endblock %}
+    </div>
+
+</body>
+</html>

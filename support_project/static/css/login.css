@@ -1,0 +1,132 @@
+.auth-form {
+  background: #2f2f2f;
+  padding: 40px 50px;
+  border-radius: 15px;
+  max-width: 500px;
+  margin: 80px auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  color: #eee;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #bbb;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.auth-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #ccc;
+  font-size: 15px;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 22px;
+  border-radius: 10px;
+  border: none;
+  background: #444;
+  color: #eee;
+  font-size: 16px;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.auth-form input:focus {
+  outline: none;
+  background: #555;
+  box-shadow: 0 0 8px #88c0d0;
+  color: #fff;
+}
+
+.auth-form button {
+  width: 100%;
+  padding: 15px 0;
+  background: #607d8b;
+  border: none;
+  border-radius: 15px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.auth-form button:hover {
+  background: #455a64;
+  box-shadow: 0 5px 15px rgba(69, 90, 100, 0.7);
+}
+
+.switch-link {
+  text-align: center;
+  margin-top: 15px;
+  color: #ccc;
+}
+
+.switch-link a {
+  color: #88c0d0;
+  text-decoration: none;
+}
+
+.error {
+  color: #f88;
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+ 
+.navbar {
+  background-color: #2f2f2f;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.navbar .right-links {
+  display: flex;
+  gap: 15px;
+}
+
+.navbar .nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+  text-decoration: underline;
+}
+
+.auth-container {
+  margin-top: 80px;
+}
+
+/* تنسيق اللوغو */
+.logo span {
+  color: #ccc;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer; /* شكل اليد عند المرور */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.logo span:hover {
+  color: #fff; /* لون مختلف عند المرور */
+  transform: scale(1.05); /* تكبير بسيط عند المرور */
+}
+

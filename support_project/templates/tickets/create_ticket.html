@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}إنشاء تذكرة{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/ticket_form.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="ticket-form">
+    <form method="POST" class="ticket-form">
+        {% csrf_token %}
+        
+        <label>Ticket Title:</label>
+        {{ form.title }}
+
+        <label>Issue Description:</label>
+        {{ form.description }}
+
+        <label>Priority:</label>
+        {{ form.priority }}
+
+        <label>Department:</label>
+        {{ form.department }}
+
+        <button type="submit">Send</button>
+    </form>
+</div>
+{% endblock %}

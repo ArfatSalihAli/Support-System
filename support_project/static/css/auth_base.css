@@ -1,0 +1,13 @@
+.auth-navbar {
+  height: 60px;
+  background-color: #2f2f2f;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.auth-navbar .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
